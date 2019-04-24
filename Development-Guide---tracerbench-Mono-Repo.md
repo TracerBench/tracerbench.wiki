@@ -1,17 +1,28 @@
-# Project Title
+# Introduction
 
-One Paragraph of project description goes here
+This wiki will guide you to get quickly get started with development
 
 ## Getting Started
 
 These instructions will get you a copy of the project up and running on your local machine for development and testing purposes. See deployment for notes on how to deploy the project on a live system.
 
 ### Prerequisites
-
-What things you need to install the software and how to install them
+**[node](https://nodejs.org/en/)**
 
 ```
-Give examples
+https://nodejs.org/dist/v10.15.3/node-v10.15.3.pkg
+```
+
+**[yarn](https://yarnpkg.com/lang/en/docs/install/#mac-stable)** (package manager)
+
+```
+brew install yarn
+```
+
+**lerna** (monorepo manager)
+
+```
+npm install -g lerna
 ```
 
 ### Installing
